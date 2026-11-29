@@ -47,6 +47,7 @@
 
             # markup
             "typst"
+            "tex"
             "json"
             "markdown"
             "toml"

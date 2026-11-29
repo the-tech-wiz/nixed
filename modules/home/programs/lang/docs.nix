@@ -4,6 +4,8 @@
       typst
       tinymist
       typstyle
+      pandoc
+      texliveBasic
     ];
   };
 }
