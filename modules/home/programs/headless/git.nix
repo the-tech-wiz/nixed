@@ -25,6 +25,7 @@
           enable = true;
           mode = "both";
         };
+        jujutsu.enable = true;
       };
       lazygit = {
         enable = true;
@@ -35,7 +36,7 @@
           ];
         };
       };
-      jj = {
+      jujutsu = {
         enable = true;
       };
     };
