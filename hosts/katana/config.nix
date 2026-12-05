@@ -23,7 +23,7 @@ in {
           base
           katana
           gaming
-          virtualization
+          virtualisation
           audio-video
         ]);
     });
