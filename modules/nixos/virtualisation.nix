@@ -30,7 +30,6 @@
       # == VMs ==
       quickemu
       distrobox
-      virtualbox
     ];
     users.extraGroups.vboxusers.members = ["techwiz" "root"];
   };
