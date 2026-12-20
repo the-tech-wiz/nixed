@@ -35,7 +35,7 @@
       {
         trusted-users = ["root" "@wheel"];
         experimental-features = ["nix-command" "flakes" "coerce-integers" "pipe-operator"];
-        max-jobs = 0;
+        max-jobs = 3;
       }
       // useCaches [
         {

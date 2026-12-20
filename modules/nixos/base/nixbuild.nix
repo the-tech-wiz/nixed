@@ -2,9 +2,11 @@
   flake.modules.nixos.base = {
     programs.ssh.extraConfig = ''
       Host eu.nixbuild.net
+        PubkeyAcceptedKeyTypes ssh-ed25519
         ServerAliveInterval 60
         IdentityFile /etc/ssh/ssh_host_ed25519_key
     '';
+    # to access nixbuild settings: sudo ssh -i <the key above, e.g. /etc/ssh/ssh_host_ed25519_key> eu.nixbuild.net
 
     programs.ssh.knownHosts = {
       nixbuild = {
@@ -21,6 +23,7 @@
           hostName = "eu.nixbuild.net";
           system = "x86_64-linux";
           maxJobs = 100;
+          speedFactor = 10;
           supportedFeatures = ["benchmark" "big-parallel" "kvm" "nixos-test" "ca-derivations"];
         }
       ];
