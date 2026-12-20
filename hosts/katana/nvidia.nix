@@ -12,7 +12,7 @@
     services.xserver.videoDrivers = ["nvidia"];
 
     # nvtop
-    environment.systemPackages = [pkgs.nvtopPackages.full];
+    environment.systemPackages = [pkgs.nvtop];
 
     hardware.nvidia = {
       # Modesetting is required.
