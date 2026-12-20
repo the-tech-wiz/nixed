@@ -143,9 +143,24 @@
 
         search = {
           force = true;
-          default = "duckduckgonoai";
+          default = "kagi";
 
           engines = {
+            kagi = {
+              name = "Kagi";
+              definedAliases = ["k"];
+              urls = [
+                {
+                  template = "https://kagi.com/search";
+                  params = [
+                    {
+                      name = "q";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+            };
             duckduckgonoai = {
               name = "DuckDuckGo No AI";
               definedAliases = ["d"];
